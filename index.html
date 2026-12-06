@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KIW &amp; Fah — 8 Months Anniversary</title>
+  <meta name="description" content="สุขสันต์วันครบรอบ 8 เดือน — KIW &amp; Fah (06.04.2026 — 06.12.2026)" />
+  <meta name="theme-color" content="#FBFBF9" />
+
+  <!-- Fonts: Cormorant Garamond (Editorial Display) + IBM Plex Sans Thai & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Thin editorial scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Minimal Glass Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="KIW &amp; Fah Home">
+        <span class="brand-title" id="navBrand">KIW &amp; Fah</span>
+      </a>
+
+      <nav class="site-nav" aria-label="หลัก">
+        <a href="#timeline" class="nav-link">เรื่องราว</a>
+        <a href="#gallery" class="nav-link">ความทรงจำ</a>
+        <a href="#cards" class="nav-link">ความในใจ</a>
+        <a href="#letter" class="nav-link">จดหมาย</a>
+      </nav>
+
+      <div class="header-badge" id="headerBadge">08 MONTHS</div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" id="heroEyebrow">06 APRIL 2026 — 06 DECEMBER 2026</p>
+
+          <h1 class="hero-title">
+            <span class="hero-title-main" id="heroTitle">KIW &amp; Fah</span>
+            <span class="hero-title-sub" id="heroSubtitle">Eight months of us.</span>
+          </h1>
+
+          <p class="hero-lead" id="heroLead"></p>
+
+          <div class="hero-actions">
+            <a href="#letter" class="btn btn-primary">
+              <span>เปิดจดหมายถึงเธอ</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#timeline" class="btn btn-ghost">ดูความทรงจำของเรา</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="สรุประยะเวลาของเรา">
+            <div class="metric">
+              <span class="metric-value" id="metricMonths">08</span>
+              <span class="metric-label">เดือนที่อยู่ด้วยกัน</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric">
+              <span class="metric-value" id="metricDays">244</span>
+              <span class="metric-label">วันตั้งแต่วันแรก</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric">
+              <span class="metric-value metric-value-date" id="metricSince">6 เมษายน 2026</span>
+              <span class="metric-label">จุดเริ่มต้นของเรา</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <figure class="hero-frame-primary">
+            <img id="heroMainImg" src="" alt="" loading="eager" />
+            <figcaption class="hero-frame-caption" id="heroMainCaption"></figcaption>
+          </figure>
+
+          <figure class="hero-frame-secondary">
+            <img id="heroSecondaryImg" src="" alt="" loading="eager" />
+          </figure>
+
+          <div class="hero-floating-tag" aria-hidden="true">
+            <span class="tag-dot"></span>
+            <span id="heroFloatingText">6 เมษายน — 6 ธันวาคม 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 01: MEMORY TIMELINE -->
+    <section class="section section-tinted" id="timeline">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 — TIMELINE</span>
+          <h2 class="section-title" id="timelineHeading">เส้นทาง 8 เดือนของเรา</h2>
+          <p class="section-desc" id="timelineSubheading"></p>
+        </div>
+
+        <div class="timeline-list" id="timelineList"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: PHOTO GALLERY -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 — ARCHIVE</span>
+          <h2 class="section-title" id="galleryHeading">ความทรงจำที่เค้าอยากเก็บไว้</h2>
+          <p class="section-desc" id="gallerySubheading"></p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: INTERACTIVE KEEPSAKE CARDS -->
+    <section class="section section-tinted" id="cards">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-index">03 — KEEPSAKE NOTES</span>
+            <h2 class="section-title" id="cardsHeading">การ์ดความในใจทีละใบ</h2>
+            <p class="section-desc" id="cardsSubheading"></p>
+          </div>
+
+          <button type="button" class="btn btn-subtle" id="flipAllBtn" aria-pressed="false">
+            เปิดอ่านทุกใบ
+          </button>
+        </div>
+
+        <div class="cards-grid" id="cardsGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: INTERACTIVE LETTER -->
+    <section class="section letter-section" id="letter">
+      <div class="container letter-container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-index">04 — LETTER FOR FAH</span>
+          <h2 class="section-title" id="letterHeading">จดหมายครบรอบ 8 เดือน</h2>
+          <p class="section-desc" id="letterSubheading"></p>
+        </div>
+
+        <div class="envelope-stage reveal" id="envelopeStage">
+          <!-- Closed Envelope View -->
+          <div class="envelope-card" id="envelopeClosed">
+            <div class="envelope-flap" aria-hidden="true"></div>
+            <div class="envelope-body">
+              <div class="envelope-meta-top">
+                <span>TO: FAH</span>
+                <span>06.12.2026</span>
+              </div>
+
+              <button type="button" class="wax-seal" id="openLetterBtn" aria-label="เปิดซองจดหมายถึงฟ้า">
+                <span class="wax-seal-num">08</span>
+                <span class="wax-seal-label">แตะเพื่อเปิด</span>
+              </button>
+
+              <p class="envelope-hint">จากเค้าถึงเธอ — ครบรอบ 8 เดือนของเรา</p>
+            </div>
+          </div>
+
+          <!-- Opened Letter Paper -->
+          <article class="letter-paper" id="letterPaper" aria-hidden="true">
+            <div class="letter-paper-top">
+              <div>
+                <p class="letter-eyebrow">EDITION 08 · ANNIVERSARY NOTE</p>
+                <h3 class="letter-salutation" id="letterSalutation"></h3>
+              </div>
+              <span class="letter-date" id="letterDate">06 Dec 2026</span>
+            </div>
+
+            <div class="letter-content" id="letterBody"></div>
+
+            <div class="letter-footer">
+              <div class="letter-signature-wrap">
+                <span class="letter-closing" id="letterClosing"></span>
+                <span class="letter-signature" id="letterSignature"></span>
+              </div>
+
+              <button type="button" class="btn btn-subtle" id="closeLetterBtn">
+                เก็บใส่ซอง
+              </button>
+            </div>
+          </article>
+
+          <!-- Subtle celebration particle layer -->
+          <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand" id="footerBrand">KIW &amp; Fah</div>
+      <p class="footer-note" id="footerNote"></p>
+      <p class="footer-date">06.04.2026 — 06.12.2026 · 8 Months</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="ดูรูปภาพขนาดเต็ม" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="ปิดรูปภาพ">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="รูปก่อนหน้า">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M12.5 4.5L7 10L12.5 15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="" />
+        <video id="lightboxVideo" controls playsinline preload="metadata" hidden></video>
+        <figcaption class="lightbox-caption">
+          <div class="lightbox-caption-text">
+            <strong id="lightboxTitle"></strong>
+            <span id="lightboxDesc"></span>
+          </div>
+          <span class="lightbox-counter" id="lightboxCounter">1 / 10</span>
+        </figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="รูปถัดไป">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M7.5 4.5L13 10L7.5 15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="./content.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
